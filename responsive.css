@@ -1,0 +1,160 @@
+/* Penyengat Kite - Media Queries (css/responsive.css) */
+
+/* 1. Tablet (768px - 992px) */
+@media (min-width: 768px) and (max-width: 992px) {
+  .baris-nav {
+    gap: 16px;
+  }
+  .merek {
+    font-size: 0.92rem;
+    letter-spacing: 0.08em;
+  }
+  .menu {
+    gap: 18px;
+  }
+  .menu a {
+    font-size: 0.74rem;
+    letter-spacing: 0.03em;
+  }
+  .hero {
+    padding-top: 64px;
+  }
+  .judul-hero {
+    font-size: 2.6rem;
+  }
+  .judul-halaman,
+  .judul-besar {
+    font-size: 2.4rem;
+  }
+  .judul-seksi {
+    font-size: 2rem;
+  }
+  .seksi {
+    padding: 72px 0;
+  }
+  .seksi-rapat {
+    padding: 48px 0 72px;
+  }
+  .grid-bingkai,
+  .grid-katalog,
+  .grid-sumber,
+  .kaki-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .grid-editorial,
+  .grid-sejarah,
+  .grid-hitung {
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+}
+
+/* 2. Smartphone (< 768px) */
+@media (max-width: 767px) {
+  .tombol-menu {
+    display: inline-flex;
+  }
+  .panel-nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    align-items: stretch;
+    padding: 8px 5% 24px;
+    background-color: var(--primary-dark);
+    border-top: 1px solid rgba(255, 255, 255, 0.16);
+  }
+  .panel-nav.tampil {
+    display: flex;
+  }
+  .menu {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+  }
+  .menu a {
+    display: block;
+    padding: 14px 0;
+    font-size: 0.86rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+  }
+  .menu a[aria-current="page"] {
+    border-bottom-color: var(--accent);
+  }
+  .hero {
+    padding: 48px 0 32px;
+  }
+  .judul-hero,
+  .judul-besar {
+    font-size: 2rem;
+  }
+  .judul-halaman {
+    font-size: 1.9rem;
+  }
+  .judul-seksi {
+    font-size: 1.7rem;
+  }
+  .hero-isi {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 24px;
+  }
+  .rel {
+    flex-direction: row;
+    align-items: center;
+    gap: 8px;
+  }
+  .rel button[aria-pressed="true"]::after {
+    display: none;
+  }
+  .progres {
+    margin-top: 32px;
+  }
+  .banner {
+    padding: 48px 0 44px;
+  }
+  .seksi {
+    padding: 64px 0;
+  }
+  .seksi-rapat {
+    padding: 40px 0 64px;
+  }
+  .grid-bingkai,
+  .grid-katalog,
+  .grid-2,
+  .grid-sumber,
+  .kaki-grid {
+    grid-template-columns: 1fr;
+  }
+  .grid-editorial,
+  .grid-sejarah,
+  .grid-hitung {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  .panel-gurindam,
+  .form-kunjungan,
+  .kotak,
+  .panel-garis,
+  .kotak-sumber {
+    padding: 22px;
+  }
+  .aksi-gurindam {
+    flex-direction: column;
+  }
+  .aksi-hero .tombol {
+    width: 100%;
+  }
+  .filter {
+    gap: 0 18px;
+  }
+  .kartu-ringkasan dl {
+    grid-template-columns: 1fr;
+    gap: 2px;
+  }
+  .kartu-ringkasan dd {
+    margin-bottom: 8px;
+  }
+}
