@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Penyengat Kite: Portal Informasi Terintegrasi Wisata Pulau Penyengat</title>
+  <meta name="description" content="Portal informasi awal terintegrasi wisata Pulau Penyengat: 7 situs bersejarah, sejarah dan budaya Melayu, 4 produk kuliner lokal, serta transportasi pompong dan estimasi biaya.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+  <link rel="icon" type="image/png" href="assets/images/logo-penyengat-kite.png">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="lewati" href="#konten">Lewati ke konten utama</a>
+
+  <header class="kepala">
+    <div class="wadah baris-nav">
+      <a href="index.html" class="merek" aria-label="Penyengat Kite, kembali ke beranda">
+        <img src="assets/images/logo-penyengat-kite.png" alt="" class="logo-merek" width="44" height="38">
+        <span>PENYENGAT KITE</span>
+      </a>
+      <button type="button" id="tombol-menu" class="tombol-menu" aria-expanded="false" aria-controls="menu-nav" aria-label="Buka menu navigasi">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <div id="menu-nav" class="panel-nav">
+        <nav class="menu" aria-label="Navigasi utama">
+          <a href="index.html" aria-current="page">Beranda</a>
+          <a href="destinasi.html">Destinasi</a>
+          <a href="sejarah.html">Sejarah</a>
+          <a href="panduan.html">Panduan</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main id="konten">
+    <div class="kanvas-hero">
+      <img id="gambar-hero" class="gambar-hero" src="assets/images/masjid-raya.jpeg" alt="Masjid Raya Sultan Riau di Pulau Penyengat" width="1024" height="576" fetchpriority="high">
+      <section class="hero" aria-labelledby="hero-judul">
+        <div class="wadah">
+          <div class="hero-isi">
+            <div class="hero-teks">
+              <h1 id="hero-judul" class="judul-hero">Warisan Sejarah, Budaya, dan Religi Melayu Kesultanan Riau-Lingga</h1>
+              <p id="hero-sub" class="sub-hero">Media informasi awal yang menyatukan panduan 7 situs bersejarah, literasi budaya Melayu, 5 produk kuliner lokal, serta mekanisme penyeberangan pompong untuk membantu persiapan kunjungan ke Pulau Penyengat.</p>
+              <div class="aksi-hero">
+                <a href="destinasi.html" class="tombol tombol-emas">Jelajahi Destinasi &amp; Kuliner</a>
+                <a href="panduan.html" class="tombol tombol-garis-terang">Panduan Pompong &amp; Estimasi Biaya</a>
+              </div>
+            </div>
+            <div class="rel" role="group" aria-label="Sorotan informasi utama">
+              <button type="button" data-slide="0" aria-pressed="true" aria-label="Sorotan 1: Warisan Kesultanan Riau-Lingga">01</button>
+              <button type="button" data-slide="1" aria-pressed="false" aria-label="Sorotan 2: Tujuh situs bersejarah">02</button>
+              <button type="button" data-slide="2" aria-pressed="false" aria-label="Sorotan 3: Empat kuliner lokal">03</button>
+              <button type="button" data-slide="3" aria-pressed="false" aria-label="Sorotan 4: Operasional pompong">04</button>
+            </div>
+          </div>
+          <div class="progres" aria-hidden="true"><i id="isi-progres"></i></div>
+        </div>
+      </section>
+    </div>
+
+    <section id="pilar" class="seksi seksi-gelap" aria-labelledby="judul-pilar">
+      <div class="wadah">
+        <div class="kepala-seksi tengah">
+          <h2 id="judul-pilar" class="judul-seksi">Empat Ruang Informasi Utama</h2>
+          <p class="keterangan-seksi">Dirancang sebagai portal terpadu agar calon pengunjung memperoleh gambaran awal destinasi, sejarah, kuliner, dan transportasi dalam satu alur.</p>
+          <div class="pemisah" aria-hidden="true"><i></i></div>
+        </div>
+        <div class="grid-bingkai">
+          <a href="destinasi.html" class="bingkai">
+            <img src="assets/images/masjid-raya.jpeg" alt="" width="600" height="750" loading="lazy">
+            <div><h3>Destinasi Wisata</h3><p>7 situs bersejarah dan cagar budaya Pulau Penyengat</p></div>
+          </a>
+          <a href="sejarah.html" class="bingkai">
+            <img src="assets/images/makam-raja-ali-haji.jpeg" alt="" width="600" height="750" loading="lazy">
+            <div><h3>Sejarah &amp; Budaya</h3><p>Warisan Kesultanan Riau-Lingga dan karya sastra Gurindam Dua Belas</p></div>
+          </a>
+          <a href="destinasi.html?kategori=kuliner" class="bingkai">
+            <img src="assets/images/kue-deram-deram.jpeg" alt="" width="600" height="750" loading="lazy">
+            <div><h3>Kuliner Lokal</h3><p>Air Dohot, Deram-deram, Serundeng Ikan, Sambal Lumat, dan otak-otak</p></div>
+          </a>
+          <a href="panduan.html" class="bingkai">
+            <img src="assets/images/pompong.jpeg" alt="" width="600" height="750" loading="lazy">
+            <div><h3>Transportasi Pompong</h3><p>Sistem antrean 15 penumpang, tarif terverifikasi, dan simulasi biaya</p></div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="gurindam" class="seksi seksi-terang" aria-labelledby="judul-warisan">
+      <div class="wadah grid-editorial">
+        <div>
+          <h2 id="judul-warisan" class="judul-besar">Gurindam Dua Belas, Warisan Intelektual dari Pulau Penyengat</h2>
+          <p class="isi-editorial">Karya sastra Melayu gubahan Raja Ali Haji ini memuat dua belas pasal nasihat moral, keagamaan, budi pekerti, dan tata kelola kepemimpinan. Gunakan pemilih pasal atau tombol navigasi untuk membaca bait beserta makna ringkasnya.</p>
+          <a href="sejarah.html" class="tautan-teks">Pelajari sejarah dan klasifikasi sumber informasi</a>
+        </div>
+
+        <aside class="panel-gurindam" aria-labelledby="judul-gurindam">
+          <p class="kecil">Karya Sastra Raja Ali Haji</p>
+          <h3 id="judul-gurindam">Gurindam Dua Belas</h3>
+          <label for="pilih-pasal">Pilih pasal (1 sampai 12)</label>
+          <select id="pilih-pasal" class="pilih-gelap">
+            <option value="0">Pasal 1: Pegangan Agama</option>
+            <option value="1">Pasal 2: Mengenal yang Empat</option>
+            <option value="2">Pasal 3: Memelihara Lidah dan Indera</option>
+            <option value="3">Pasal 4: Hati Kerajaan Tubuh</option>
+            <option value="4">Pasal 5: Mengenal Orang Berilmu</option>
+            <option value="5">Pasal 6: Memilih Sahabat Sejati</option>
+            <option value="6">Pasal 7: Menjaga Perkataan</option>
+            <option value="7">Pasal 8: Kejujuran dan Amanah</option>
+            <option value="8">Pasal 9: Menjauhi Perbuatan Tercela</option>
+            <option value="9">Pasal 10: Berbakti kepada Orang Tua</option>
+            <option value="10">Pasal 11: Berjasa kepada Sebangsa</option>
+            <option value="11">Pasal 12: Pemimpin dan Musyawarah</option>
+          </select>
+          <p id="pasal-gurindam" class="pasal-aktif" aria-live="polite">Pasal 1 dari 12, Kutipan Pertama</p>
+          <blockquote id="bait-gurindam">&ldquo;Barang siapa tiada memegang agama,<br>Sekali-kali tiada boleh dibilangkan nama.&rdquo;</blockquote>
+          <p id="makna-gurindam" class="makna"><strong>Makna:</strong> Agama merupakan pegangan hidup dan pondasi utama kehormatan serta jati diri manusia.</p>
+          <div class="aksi-gurindam">
+            <button type="button" id="tombol-sebelumnya" class="tombol tombol-garis-terang">Pasal sebelumnya</button>
+            <button type="button" id="tombol-gurindam" class="tombol tombol-emas">Pasal berikutnya</button>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="kaki">
+    <div class="wadah kaki-grid">
+      <div>
+        <a href="index.html" class="merek" aria-label="Penyengat Kite, kembali ke beranda">
+          <img src="assets/images/logo-penyengat-kite.png" alt="" class="logo-merek" width="40" height="34" loading="lazy">
+          <span>PENYENGAT KITE</span>
+        </a>
+        <p>Portal informasi terintegrasi wisata Pulau Penyengat berbasis observasi lapangan, wawancara, literatur ilmiah, dan rujukan situs terkait. Bukan layanan pemesanan tiket.</p>
+      </div>
+      <nav aria-label="Navigasi halaman">
+        <h2>Ruang Informasi</h2>
+        <ul>
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="destinasi.html">Destinasi &amp; Kuliner</a></li>
+          <li><a href="sejarah.html">Sejarah</a></li>
+          <li><a href="panduan.html">Panduan &amp; Estimasi</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Akses cepat fitur">
+        <h2>Akses Cepat</h2>
+        <ul>
+          <li><a href="destinasi.html?kategori=kuliner">Katalog 5 Kuliner Lokal</a></li>
+          <li><a href="sejarah.html#sumber-informasi">Klasifikasi Sumber Informasi</a></li>
+          <li><a href="panduan.html#kalkulator">Kalkulator Estimasi Biaya</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="wadah kaki-bawah">
+      <p> &copy;2026 Penyengat Kite | Penyengat, Tanjung Pinang, Kepulauan Riau | UMRAH</p>
+    </div>
+  </footer>
+</body>
+</html>
